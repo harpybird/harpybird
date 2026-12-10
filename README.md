@@ -1,16 +1,14 @@
-## Hi there 👋
+## hi!
 
-<!--
-**harpybird/harpybird** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+bpd suspecting szpd
 
-Here are some ideas to get you started:
+system 
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+https://dni-criteria.carrd.co/ + proship dni
+
+uhm phighting area on ponytown iwc please
+
+
+i like phighting, tmirb, roblox args, minecraft args, roblox horror in general, psychological horror, and uu smp / ls smp
+
+note im not mentally stable i may interact with people weirdly and may be a bit dry 
